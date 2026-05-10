@@ -1,0 +1,108 @@
+a.amazon_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2018/02/amazon_btn.jpg) center 27px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+a.barnes_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2018/02/barnes_btn.jpg) center 27px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+a.bam_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2018/02/bam_btn.jpg) center 24px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+a.itunes_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2018/02/itunes_btn.jpg) center 16px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+a.indie_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2018/02/indie_bound.jpg) center 9px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+a.book_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2018/02/book_btn.jpg) center 18px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+a.bookshop_link {
+    background: #f5f5f5 url(https://shannonmessenger.com/wp-content/uploads/2020/03/bookshop_logo.jpg) center 25px no-repeat;
+}
+a.oblong_btn {
+    display: block;
+    border: solid 5px #000000;
+    width: 200px;
+    height: 85px;
+    border-radius: 50px;
+    text-decoration: none;
+    margin: 15px 0px;
+    font-size: 0px;
+}
+
+.Book1-3{
+    font-size: 30px;
+    line-height: 35px;
+    padding: 20px 0px 20px 0px;
+    font-family: 'Cinzel', serif;
+}
+
+.head{
+    text-decoration: none;
+}
